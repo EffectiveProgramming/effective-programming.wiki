@@ -1,6 +1,6 @@
 # XSLT value of an attribute
 
-[Using node attribute as value XSLT](https://social.msdn.microsoft.com/Forums/en-US/5e1e550f-cd0a-482a-b94d-bc4bcb553c66/using-node-attribute-as-value-xslt?forum=xmlandnetfx)
+- [Using node attribute as value XSLT](https://social.msdn.microsoft.com/Forums/en-US/5e1e550f-cd0a-482a-b94d-bc4bcb553c66/using-node-attribute-as-value-xslt?forum=xmlandnetfx)
 
 # Escaping characters
 
