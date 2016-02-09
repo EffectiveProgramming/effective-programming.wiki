@@ -1,0 +1,5 @@
+# Screencapture
+
+```bash
+while true ; do sleep 15 && echo `date`' Capturing screenshot…' && screencapture -C -m -t jpg -x -f cap.`date +%s`.jpg ; done
+```
